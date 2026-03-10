@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reportes generados
+Reporte_DFIR_*.txt
+Reporte_DFIR_*.json
+Reporte_DFIR_*_IOCs.csv
+html_report.txt
+html_report.json
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs y otros
+*.log
+.vscode/

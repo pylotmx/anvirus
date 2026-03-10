@@ -1,0 +1,10 @@
+rich==13.7.0
+prompt_toolkit==3.0.43
+tldextract==3.6.0
+pyinstaller>=6.4.0
+jsbeautifier==1.15.1
+esprima==4.0.1
+yara-python>=4.3.0
+beautifulsoup4==4.12.3
+dnspython==2.6.1
+requests==2.32.3

@@ -1,0 +1,7 @@
+# URLs de prueba seguras (defangeadas)
+hxxp://127.0.0.1/admin.php
+hxxp://login-update-banco[.]com/verify
+hxxps://bit[.]ly/3xZy1
+
+# Código sospechoso ofuscado (seguro para ver)
+eval(atob("YWxlcnQoIlBydWViYSBkZSBzZWd1cmlkYWQiKQ=="))
